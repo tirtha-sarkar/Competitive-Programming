@@ -86,7 +86,11 @@ Every solution represents a learning experience and another step toward becoming
 
 ## 🔗 Coding Profile
 
-\<p align="center">   \<a href="[https://codeforces.com/profile/tirthasarkar2](https://codeforces.com/profile/tirthasarkar2)">     \<img src="[https://img.shields.io/badge/Codeforces-tirthasarkar2-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white](https://img.shields.io/badge/Codeforces-tirthasarkar2-1F8ACB?style=for-the-badge\&logo=codeforces\&logoColor=white)" alt="Codeforces Profile" />   \</a> \</p>
+## 🔗 Coding Profile
+
+[![Codeforces Profile](https://img.shields.io/badge/Codeforces-tirthasarkar2-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/tirthasarkar2)
+
+**Check out my Codeforces profile and competitive programming journey!**
 
 \<p align="center">   \<b>Check out my Codeforces profile and competitive programming journey!\</b> \</p>
 
