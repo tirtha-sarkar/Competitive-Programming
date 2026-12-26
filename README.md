@@ -1,6 +1,9 @@
-# 💻 Codeforces Problem Solving
+# 💻 Competitive Programming & Problem Solving
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Language-C++-blue?style=for-the-badge&logo=cplusplus&logoColor=white](https://img.shields.io/badge/Language-C++-blue?style=for-the-badge\&logo=cplusplus\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Platform-Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white](https://img.shields.io/badge/Platform-Codeforces-1F8ACB?style=for-the-badge\&logo=codeforces\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Focus-Problem%20Solving-success?style=for-the-badge](https://img.shields.io/badge/Focus-Problem%20Solving-success?style=for-the-badge)" /> \</p>
+\<p align="center">   \<img src="[https://img.shields.io/badge/Language-C++-blue?style=for-the-badge&logo=cplusplus&logoColor=white](https://img.shields.io/badge/Language-C++-blue?style=for-the-badge\&logo=cplusplus\&logoColor=white)" alt="C++" />   \<img src="[https://img.shields.io/badge/Platform-Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white](https://img.shields.io/badge/Platform-Codeforces-1F8ACB?style=for-the-badge\&logo=codeforces\&logoColor=white)" alt="Codeforces" />   \<img src="[https://img.shields.io/badge/Focus-Problem%20Solving-success?style=for-the-badge](https://img.shields.io/badge/Focus-Problem%20Solving-success?style=for-the-badge)" alt="Problem Solving" /> \</p>
+
+\<p align="center">   \<b>Learning • Practicing • Improving\</b> \</p>
+
 
 ## 👋 About This Repository
 
